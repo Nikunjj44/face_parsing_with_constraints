@@ -63,8 +63,7 @@ The architecture can further be improved by incorporating more skip connections 
 ## Academic Context
 Completed during my Graduate studies at **Nanyang Technological University (NTU), Singapore**.
 
-* **Course:** AI6126 - Advanced Computer Vision
-* **Project:** Project 1
+* **Course:** Advanced Computer Vision
 * **Semester:** AY 2025/2026, Semester 2
 * **Grade Achieved** A+
 
