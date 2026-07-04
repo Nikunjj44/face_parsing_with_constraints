@@ -65,7 +65,7 @@ Completed during my Graduate studies at **Nanyang Technological University (NTU)
 
 * **Course:** AI6126 - Advanced Computer Vision
 * **Project:** Project 1
-* **Semester:** AY 2025/2026, Semester 1
+* **Semester:** AY 2025/2026, Semester 2
 * **Grade Achieved** A+
 
 ## Usage
