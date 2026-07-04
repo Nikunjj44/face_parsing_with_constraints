@@ -1,4 +1,4 @@
-# CelebAMask Face Parsing with Modified MobileViT-XXS
+# CelebAMask Face Parsing
 
 This project aims to implement a face parsing pipeline that performs semantic segmentation of human faces on the CelebAMask-HQ dataset under strict parameter and data constraints. The components covered in this repository include a modified MobileViT-XXS architecture, a mixed loss function combining pixel, region and boundary based losses, and extensive ablation studies for hyperparameter tuning.
 
